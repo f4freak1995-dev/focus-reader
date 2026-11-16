@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-11-15",
   "mac": {
-    "version": "0.1.28",
+    "version": "0.1.31",
     "status": "published",
     "architecture": "aarch64",
-    "sha256": "18b0636adb445a19c4a035bf6d8eac232c56a0214524c04d6a8ae02229b27825",
-    "url": "https://github.com/f4freak1995-dev/focus-reader/releases/download/v0.1.28-macos-testing/Focus-Reader-0.1.28-macOS-AppleSilicon.dmg",
+    "sha256": "de9fe407d7a76fe3d77b17a9b894f77b4c47142a9a9a42f5505342558fc24baa",
+    "url": "https://github.com/f4freak1995-dev/focus-reader/releases/download/v0.1.31-macos-testing/Focus-Reader-0.1.31-macOS-AppleSilicon.dmg",
     "notarized": false,
-    "bytes": 132239046,
+    "bytes": 133204952,
     "signature": "ad-hoc",
     "codeProtection": "obfuscated-reading-core"
   },

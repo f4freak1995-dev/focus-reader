@@ -6,7 +6,7 @@ Focus Reader 的产品展示与发布页面：本地桌面阅读器，包含普�
 
 ## 当前状态
 
-- macOS：0.1.28 公开测试版，Apple Silicon。已发布完整 DMG，包含六种离线阅读字体与首次使用引导；下载和 SHA256 见 [release-manifest.json](release-manifest.json)。尚未通过 Apple 公证。
+- macOS：0.1.31 公开测试版，Apple Silicon。已发布完整 DMG，包含六种离线阅读字体与首次使用引导；下载和 SHA256 见 [release-manifest.json](release-manifest.json)。尚未通过 Apple 公证。
 - Windows：0.1.31 测试版，x64。启动后后台检查官网版本清单并在有更新时提示，需由用户手动下载和安装；保留离线词典、拼音、字体和四种阅读模式。安装器未做 Authenticode 发布签名。下载和 SHA256 见 [release-manifest.json](release-manifest.json)。原创阅读核心使用发布混淆，用户书库未加密，开放词典及许可保持可读取。
 - 跨设备同步：尚未实现，需要同协议的两端更新和真实往返测试。
 
@@ -16,7 +16,7 @@ Focus Reader 的产品展示与发布页面：本地桌面阅读器，包含普�
 
 首页、下载/安装教程、FAQ、版权、许可与隐私页面均有静态英文版本，位于 `en/`。初次访问默认按浏览器语言偏好显示中文或英文；未支持的语言回退英文，直接访问英文路径也可查看英文。右上角 **中文 / English** 可手动切换，选择通过浏览器 localStorage 保存，优先于自动检测。`?lang=en` / `?lang=zh` 可覆盖当前选择；切换保留页面及锚点。禁用存储时显式语言参数仍可随内部导航保留，禁用 JavaScript 时页面保持各自的静态语言。
 
-不查询 IP/地理位置，不调用翻译 API。网站语言不改变安装包版本、客户端语言或书籍内容。Windows 下载入口更新为 0.1.31 公共测试安装器；Mac 为 0.1.28，已在 Apple Silicon / WKWebView 实测。Windows 新增英文自适应词库、拼音和脚注导航；焦点渲染性能已在本机合成长篇测试验证。
+不查询 IP/地理位置，不调用翻译 API。网站语言不改变安装包版本、客户端语言或书籍内容。Windows 下载入口更新为 0.1.31 公共测试安装器；Mac 为 0.1.31，已在 Apple Silicon / WKWebView 实测。Windows 新增英文自适应词库、拼音和脚注导航；焦点渲染性能已在本机合成长篇测试验证。
 
 中文页面为编辑源；英文文案在 `translations.en.json` 中维护，运行 `python scripts/build-english.py` 生成四个静态英文页面。发现未翻译中文时生成失败；不使用运行时 `innerHTML` 替换。发布白名单只包含网站文件，不包含阅读器源码或私人数据。
 
@@ -24,7 +24,7 @@ Focus Reader 的产品展示与发布页面：本地桌面阅读器，包含普�
 
 ## 给朋友下载安装
 
-分享 [官网下载安装入口](https://f4freak1995-dev.github.io/focus-reader/#download)。Mac 用户点“下载 Mac 安装包”，下载一个完整 DMG，约 132 MB，适用于 M 系列 Mac；Windows 用户点“下载 Windows 安装包”，下载一个 EXE，按安装向导完成。
+分享 [官网下载安装入口](https://f4freak1995-dev.github.io/focus-reader/#download)。Mac 用户点“下载 Mac 安装包”，下载一个完整 DMG，约 133 MB，适用于 M 系列 Mac；Windows 用户点“下载 Windows 安装包”，下载一个 EXE，按安装向导完成。
 
 安装只需三步：双击下载的 DMG → 把 Focus Reader 拖到 Applications（应用程序）→ 从“应用程序”打开。源码 ZIP、许可附件和校验文件都不是安装必需品。首次打开可能受 macOS 拦截：当前测试版尚未通过 Apple 公证，具体提示处理见官网说明。
 
@@ -101,3 +101,7 @@ Windows x64 测试安装器更新为 0.1.30，改进批量导入失败提示、�
 ## 2026-11-02 Windows 0.1.31 测试版
 
 Windows 0.1.31 在启动后后台检查官网版本清单，有更新时提示访问下载页，不自动下载安装。检查不发送书籍、路径、进度或笔记，但网站托管方可见 IP 地址和 User-Agent 等连接信息；网络不可用时阅读器照常使用。此前下载的版本须先手动安装一次带此功能的新版本。Mac 下载维持 0.1.28。
+
+## 2026-11-15 Mac 0.1.31 测试发布
+
+Mac 中英文下载入口与静态版本清单同步至 0.1.31 Apple Silicon DMG（约 133 MB），包含批量导入/失败恢复、系统文件队列改进和 DOMPurify 3.4.18 安全修复。仍为 ad-hoc 测试签名、未 Apple 公证；Mac 应用内下载/安装保持关闭，使用官网手动更新。Windows 当前公开入口保留。
