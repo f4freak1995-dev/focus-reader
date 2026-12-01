@@ -358,7 +358,7 @@
   "网页版书库": "Your web library",
   "你选择的原书、进度、笔记和个人字体保存在当前浏览器中。清除站点数据或关闭隐私窗口可能移除这些记录。书架支持导出单书备份。": "Books you open, progress, notes and custom fonts are stored in this browser. Clearing site data or ending a private session can remove these records. You can export a book backup from the shelf.",
   "在支持的浏览器中，你也可以授权读取和写入一个本机文件夹。备份或换电脑时，复制整个文件夹，包括 AlignReader.data，再到书架重新关联。从本地预览换到官网也需要重新授权。": "In a supported browser, you can grant read and write access to a local folder. To back up or move your library, copy the whole folder including AlignReader.data, then link it on the shelf. Moving from a local preview to this site also requires a new grant.",
-  "网页版会向本站请求程序、字体、词库分片和离线资源。阅读文件在设备上解析。选择“准备离线阅读”会把配套资源缓存到浏览器，完整下载约 555 MB。": "The web reader requests application files, fonts, dictionary shards and offline resources from this site. It processes your reading files on your device. Prepare offline reading caches the resources in your browser. The full download is about 555 MB before transfer compression.",
+  "网页版会向本站请求程序、字体、词库分片和离线资源。阅读文件在设备上解析。在设置的“离线阅读”中选择“下载离线资源”，即可把配套资源保存在当前浏览器。完整资源约 555 MB（压缩前），已缓存的文件会跳过。": "The web reader requests application files, fonts, dictionary shards and offline resources from this site. It processes your reading files on your device. In Settings, open Offline reading and select Download offline resources to save the files in this browser. The full set is about 555 MB before compression. Files already cached are reused.",
   "网页版资源": "Web reader resources",
   "查看网页版字体、词库和组件的来源与许可": "View sources and licenses for web reader fonts, dictionaries and components"
 }
