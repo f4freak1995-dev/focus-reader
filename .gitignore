@@ -2,6 +2,8 @@
 *.map
 *.epub
 *.pdf
+!read/moe-revised-usage.pdf
+!read/moe-idioms-usage.pdf
 *.dmg
 *.exe
 *.zip
@@ -16,4 +18,4 @@ documents/
 preview-*.png
 
 # Generated content-addressed website resources.
-assets/
+/assets/

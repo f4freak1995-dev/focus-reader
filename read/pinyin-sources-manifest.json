@@ -1,0 +1,15 @@
+{
+  "source": "Unicode Unihan 17.0.0",
+  "url": "https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip",
+  "license": "Unicode-3.0",
+  "sourceSha256": "f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e",
+  "properties": [
+    "kMandarin",
+    "kHanyuPinlu",
+    "kHanyuPinyin"
+  ],
+  "characters": 44350,
+  "readings": 55717,
+  "outputSha256": "9e4646bb57b59406219f023c894aa9e2fe3e8bf9e0b8004d4fd3505f0ad9b1dc",
+  "purpose": "Character alternatives only; no context disambiguation, segmentation or timing changes"
+}

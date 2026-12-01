@@ -1,0 +1,126 @@
+{
+  "version": "0.1.31",
+  "license": "OFL-1.1",
+  "runtimeNetworkRequired": false,
+  "fonts": [
+    {
+      "file": "noto-serif-cjk.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/Serif2.003/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Regular.otf",
+      "bytes": 24543080,
+      "sha256": "2a2eae2628df83556c54018c41e20fa532c1b862c5256ae8b3f23feb918d12ca",
+      "family": "noto-serif",
+      "version": "Serif2.003",
+      "formatUnmodified": true
+    },
+    {
+      "file": "noto-sans-cjk.otf",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+      "bytes": 16437364,
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+      "family": "noto-sans",
+      "version": "Sans2.004",
+      "formatUnmodified": true
+    },
+    {
+      "file": "wenkai-lite.ttf",
+      "url": "https://github.com/lxgw/LxgwWenKai-Lite/releases/download/v1.522/LXGWWenKaiLite-Regular.ttf",
+      "bytes": 13872424,
+      "sha256": "140c99ba4e28e817cec49bf82a0c5fcdc4fe633fb9dfda16d0ee8d59a8545f15",
+      "family": "wenkai",
+      "version": "v1.522",
+      "formatUnmodified": true
+    },
+    {
+      "file": "source-serif.woff2",
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/4.005R/WOFF2/VAR/SourceSerif4Variable-Roman.ttf.woff2",
+      "bytes": 429100,
+      "sha256": "940a76eda1388de39d38c8e7a79bf6ea058a387faee0a9f33c8d25c6ba05e1be",
+      "family": "source-serif",
+      "version": "4.005R",
+      "formatUnmodified": true
+    },
+    {
+      "file": "source-serif-italic.woff2",
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/4.005R/WOFF2/VAR/SourceSerif4Variable-Italic.ttf.woff2",
+      "bytes": 346688,
+      "sha256": "9d28b5749a1ad096a295cb607c521bd1af4cd9979b6f37332daf70143149fb44",
+      "family": "source-serif",
+      "version": "4.005R",
+      "formatUnmodified": true
+    },
+    {
+      "file": "literata.woff2",
+      "url": "https://raw.githubusercontent.com/googlefonts/literata/3.103/fonts/webfonts/Literata%5Bopsz%2Cwght%5D.woff2",
+      "bytes": 396224,
+      "sha256": "5e50643479bee69e0204164602f830502b0db42bbc29da83edc9980df17e34df",
+      "family": "literata",
+      "version": "3.103",
+      "formatUnmodified": true
+    },
+    {
+      "file": "literata-italic.woff2",
+      "url": "https://raw.githubusercontent.com/googlefonts/literata/3.103/fonts/webfonts/Literata-Italic%5Bopsz%2Cwght%5D.woff2",
+      "bytes": 396760,
+      "sha256": "ddfb5600779fccc34c8fc6ff32a1b60a04355e9ae00a230539d852de7e0eb4ee",
+      "family": "literata",
+      "version": "3.103",
+      "formatUnmodified": true
+    },
+    {
+      "file": "atkinson.woff2",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/fonts/webfonts/AtkinsonHyperlegibleNext%5Bwght%5D.woff2",
+      "bytes": 48188,
+      "sha256": "abde1ad5cf78b9ac575ef90d991f2e9101eb0b3b6668bde9a00e2e1e27d99afd",
+      "family": "atkinson",
+      "version": "7925f50f649b3813257faf2f4c0b381011f434f1",
+      "formatUnmodified": true
+    },
+    {
+      "file": "atkinson-italic.woff2",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/fonts/webfonts/AtkinsonHyperlegibleNext-Italic%5Bwght%5D.woff2",
+      "bytes": 52692,
+      "sha256": "34491c5a87f711d314637962f69267d28c7df3ed498082c990cdfbbc02ebf3f2",
+      "family": "atkinson",
+      "version": "7925f50f649b3813257faf2f4c0b381011f434f1",
+      "formatUnmodified": true
+    }
+  ],
+  "licenses": [
+    {
+      "file": "noto-serif-OFL.txt",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/Serif2.003/Serif/LICENSE",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    {
+      "file": "noto-sans-OFL.txt",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/LICENSE",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    {
+      "file": "wenkai-OFL.txt",
+      "url": "https://raw.githubusercontent.com/lxgw/LxgwWenKai-Lite/v1.522/OFL.txt",
+      "bytes": 4448,
+      "sha256": "c38b1994a5e48ac30ac7d1da7d0409fd8fd8127dfe28a13d6e787d5b1ef34a5e"
+    },
+    {
+      "file": "source-serif-OFL.txt",
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-serif/4.005R/LICENSE.md",
+      "bytes": 4492,
+      "sha256": "75784a295293a8992f5a8d99210566e0064a012e6dab6731305e3787f15896c7"
+    },
+    {
+      "file": "literata-OFL.txt",
+      "url": "https://raw.githubusercontent.com/googlefonts/literata/3.103/OFL.txt",
+      "bytes": 4389,
+      "sha256": "8742963604cd89dc81437811a850018fc03b2bfad686d7422c8235967c87614e"
+    },
+    {
+      "file": "atkinson-OFL.txt",
+      "url": "https://raw.githubusercontent.com/googlefonts/atkinson-hyperlegible-next/7925f50f649b3813257faf2f4c0b381011f434f1/OFL.txt",
+      "bytes": 4431,
+      "sha256": "aca6a428580965d2297d1b718042dd427c2a9443ece3b0d02d758e161e0c4030"
+    }
+  ]
+}

@@ -12,7 +12,7 @@ import hashlib
 
 ROOT = Path(__file__).resolve().parent.parent
 TRANSLATIONS = json.loads((ROOT / 'translations.en.json').read_text(encoding='utf-8'))
-ASSETS = {'styles.css', 'site.js', 'language.js', 'icon.svg', 'LICENSE.txt',
+ASSETS = {'styles.css', 'site.js', 'language.js', 'icon.svg', 'wordmark.svg', 'read/', 'LICENSE.txt',
           'THIRD_PARTY_NOTICES.md', 'DEPENDENCY_LICENSES.txt'}
 CJK = re.compile(r'[\u3400-\u9fff]')
 
@@ -80,6 +80,8 @@ class EnglishPage(HTMLParser):
                     value = translate(value)
                 elif key in ('src', 'href') and canonical_asset(value) in VERSIONED_FILES:
                     value = '../' + self.versions[canonical_asset(value)]
+                elif key == 'href' and value == 'read/?lang=zh': value = '../read/?lang=en'
+                elif key == 'href' and value == 'read/third-party.html': value = '../read/third-party.html'
                 elif key in ('src', 'href') and value in ASSETS: value = '../' + value
                 elif key == 'href' and value == 'https://support.apple.com/zh-cn/102445':
                     value = 'https://support.apple.com/en-us/102445'

@@ -1,10 +1,13 @@
-# Focus Reader
+# Align Reader 行间
 
-Focus Reader 的产品展示与发布页面：本地桌面阅读器，包含普通阅读、逐句色块、中英文 ARSVP 与焦点阅读。
+Align Reader 官网、网页版和桌面测试版下载入口。[打开网页版](https://alignreader.app/read/)
 
-**这是公开的网站仓库，不是阅读器源码仓库。** 原创阅读器实现保持非公开；没有开源授权。网站原创部分的使用范围见 [LICENSE.txt](LICENSE.txt)，开放材料继续按各自许可使用。
+本仓库公开网站和可在浏览器执行的构建产物。网页代码、词典分片及逐词时长也会下载到读者设备。原创部分的使用范围见 [LICENSE.txt](LICENSE.txt)，随附材料的来源及许可见 [网页资源说明](read/third-party.html)。
 
 ## 当前状态
+
+- 网页公开测试版在 `/read/` 运行。页面在本机处理原书，支持浏览器内书库。支持目录读写的浏览器还可以关联本机书库文件夹。网页与本地预览之间迁移时，须重新关联文件夹或恢复已导出的单书备份。
+- 在干净目录运行 `python scripts/stage-pages.py <新目录>` 可复现 Pages 工件。构建检查 `read/` 的完整文件集和 `reader-manifest.json` 中的 SHA-256。紧急暂停网页版时，在 Pages 工作流中启用 `pause_reader`，保留原书、笔记及桌面下载；恢复正常工件可重新开放。
 
 - macOS：0.1.31 公开测试版，Apple Silicon。已发布完整 DMG，包含六种离线阅读字体与首次使用引导；下载和 SHA256 见 [release-manifest.json](release-manifest.json)。尚未通过 Apple 公证。
 - Windows：0.1.31 测试版，x64。启动后后台检查官网版本清单并在有更新时提示，需由用户手动下载和安装；保留离线词典、拼音、字体和四种阅读模式。安装器未做 Authenticode 发布签名。下载和 SHA256 见 [release-manifest.json](release-manifest.json)。原创阅读核心使用发布混淆，用户书库未加密，开放词典及许可保持可读取。

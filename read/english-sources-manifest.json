@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "model": "english_lexical_candidate_v1",
+  "counts": {
+    "senses": 212608,
+    "synsets": 120564,
+    "forms": 4467,
+    "features": 432225,
+    "dictionary_headwords": 152459,
+    "frequency_words": 307629,
+    "pronunciation_words": 126045
+  },
+  "sources": {
+    "english-wordnet-2025-plus.xml.gz": {
+      "url": "https://en-word.net/static/english-wordnet-2025-plus.xml.gz",
+      "sha256": "31f4af16c54b532fd5484d4cc33aee588a31bb5b70683ae8197842fde5b586bc"
+    },
+    "cmudict.dict": {
+      "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+    },
+    "wordfreq-3.1.1.whl": {
+      "url": "https://files.pythonhosted.org/packages/24/61/62835c475d69872d30689f284497853fe33fe1d6dd18f57346d13305861d/wordfreq-3.1.1-py3-none-any.whl",
+      "sha256": "4b1c6ecffc6198be3396d5cf871c4423ca71c907c231348d352dd54d62b97473"
+    }
+  },
+  "licenses": {
+    "ewn": "CC BY 4.0; original Princeton notices retained",
+    "cmudict": "CMU permissive license",
+    "frequency": "CC BY-SA 4.0; wordfreq code Apache 2.0"
+  },
+  "derived_database_license": "CC BY-SA 4.0 (data only; does not license application code)",
+  "frequency_snapshot": "Combined corpus usage through approximately 2021, not user familiarity",
+  "database_sha256": "afd3e6a419b49568c8d38c587641d54d0ff96723cfee985c511780e2bcc8fca4",
+  "source_priority": "WordNet senses retained; CMU pronunciation supplements; frequency is independent. No last-writer overwrite.",
+  "license_files": {
+    "EWN-LICENSE.md": {
+      "url": "https://raw.githubusercontent.com/globalwordnet/english-wordnet/dc343f2683279ecbb13fab4e2fd778d7b162d287/LICENSE.md",
+      "sha256": "672cc8b5663e8dc74c4b07a9dcf477193853575b119908fd3dc0aeeb60a9dbbb"
+    },
+    "WNDB-LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/globalwordnet/english-wordnet/dc343f2683279ecbb13fab4e2fd778d7b162d287/WNDB_License.txt",
+      "sha256": "df30ec18fbabcdaf031b79ea026d3e6b959010cffe6dd7be9ac137822175b904"
+    },
+    "CMUDICT-LICENSE.txt": {
+      "url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/LICENSE",
+      "sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a"
+    },
+    "CC-BY-SA-4.0.txt": {
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt",
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    },
+    "WORDFREQ-NOTICE.md": {
+      "url": "https://raw.githubusercontent.com/rspeer/wordfreq/912caf64b657478d1dff1138efdc078947d54bb1/NOTICE.md",
+      "sha256": "d9b104dafe63886af55e7cea7484824e32e12d4e1f57f319923dd643b36d6b15"
+    },
+    "WORDFREQ-README.md": {
+      "url": "https://raw.githubusercontent.com/rspeer/wordfreq/912caf64b657478d1dff1138efdc078947d54bb1/README.md",
+      "sha256": "0f1db058e1df2e6bda2db5d0ea851a7111d2390ec16a9939d971ef53ea24f684"
+    }
+  },
+  "participants": null,
+  "measured_word_durations": false
+}

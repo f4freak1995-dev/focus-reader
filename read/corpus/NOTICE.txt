@@ -1,0 +1,3 @@
+Align Reader dictionary and timing data. See ../THIRD_PARTY_NOTICES.md or ../third-party.html in this distribution.
+English adaptive data and its derived timing candidates: CC BY-SA 4.0. Sources: Open English Wordnet team, Princeton University WordNet, Carnegie Mellon University, Robyn Speer (wordfreq), Marc Brysbaert and colleagues (SUBTLEX). See ../english-licenses/.
+Chinese sources retain their individual licenses and attribution. Keep their notices and official usage instructions with redistribution.

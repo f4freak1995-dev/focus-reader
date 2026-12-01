@@ -1,0 +1,51 @@
+[
+  {
+    "name": "moe-revised-2015-20260929.zip",
+    "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/dict_revised_2015_20260929.zip",
+    "bytes": 30615676,
+    "sha256": "65A24FFF76D0FBFA078541F39761BB9F302BDF7AD6BB48BE4CE1052D1B49F609",
+    "status": "downloaded"
+  },
+  {
+    "name": "moe-idioms-2020-20260929.zip",
+    "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/download/dict_idioms_2020_20260929.zip",
+    "bytes": 5337208,
+    "sha256": "33DC230CEB126CCCFE3DC6E17E3B38B99618B8D6C6FF85EE911493065DC2850E",
+    "status": "downloaded"
+  },
+  {
+    "name": "moe-revised-usage.pdf",
+    "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/reviseddict_10312.pdf",
+    "bytes": 109412,
+    "sha256": "0854656A196D3F2583F1E931C3CB4F2D0D7821DACB2D6B80EE5FC9D0563B86B9",
+    "status": "downloaded"
+  },
+  {
+    "name": "moe-idioms-usage.pdf",
+    "url": "https://language.moe.gov.tw/001/Upload/Files/site_content/M0001/respub/idiomsdict_10409.pdf",
+    "bytes": 113996,
+    "sha256": "CE154DE2A9FB1EEE4A591D2FA0D8CEF2437F82E72D21FECDD5098D85D81AC8AD",
+    "status": "downloaded"
+  },
+  {
+    "name": "chinese-eye-main-measures.xlsx",
+    "url": "https://osf.io/download/rmdyj/",
+    "bytes": 1058333,
+    "sha256": "2A41C8FA957DB1C57149A37F547AAED75D16E79AE2A75B2AC8AB76C0F7CAB3B9",
+    "status": "downloaded"
+  },
+  {
+    "name": "chinese-eye-main.R",
+    "url": "https://osf.io/download/7ufyz/",
+    "bytes": 32504,
+    "sha256": "A67BCBF3CA008C53B03257F6969629D70AA086B3DE79C16178B7A8AC9004ECEA",
+    "status": "downloaded"
+  },
+  {
+    "name": "cc-cedict-20261005.txt.gz",
+    "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz",
+    "bytes": 3978669,
+    "sha256": "545476AF88E2D11B8697CA53B6249F3186F0A8D1540A4572DDDA898065EB3AE2",
+    "status": "downloaded"
+  }
+]

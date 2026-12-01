@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sourceHashes": {
+    "THUOCL_caijing.txt": "68e63d2009e59c6f388eeaa789d19b6a681657de3e8e56cc3479b21cd8548542",
+    "THUOCL_IT.txt": "e8cd42c9f5559735fa3bfb91515cbe051f991efd4a803038a1d5c0da85af3526",
+    "THUOCL_law.txt": "8ef1a5f41052ac95dedde88b167c5031a43b3e0211bf128b6125736cc76ef7b2",
+    "THUOCL_lishimingren.txt": "d0e5094016e6db8c55d363dc022f48f7b1753cf6d07e216f63cf522ce8e53605",
+    "THUOCL_medical.txt": "a01f39f1677af0b6a620bbc68bf293e8e436f06248b74adb625cd61d9ad7bbcd",
+    "wikidata-Q11649.json": "23718418c673df4a2baf08068a425b053d76181d9bcc166751741be9ce070c02",
+    "wikidata-Q1299.json": "e5fb76793154b15c0bf80ea68049d6b1352a1829a2710a3bc7dd48ae519f5513",
+    "wikidata-Q15862.json": "f18dd491f2a5f2d25fe63be2e8bd0e20eac3a4a53a230d327a0d1189659a1593",
+    "wikidata-Q2306.json": "3b3d870733aefd6cbd978517df1fb6d85f82cea1c6fef7398dd0bcb040ba526d",
+    "wikidata-Q267932.json": "48ec43134b5ea42c081550ab2b3c799b77001246dd869a1e1cf3afdc47fd5c81",
+    "wikidata-Q38066.json": "8d6932a5bc3e44866cf01ee9f106fad4708b8d819bc3d8e26c15ca383aa5d7e4",
+    "wikidata-Q44190.json": "35f06bc045dfb74b6fa404212adbab25a535776397712f3ba2c0137df059189d"
+  },
+  "dictionarySha256": "4136293d97ddb80f49efb9132fb736ccf29d878d6f10cf822e6ea5fd4b496c48",
+  "counts": {
+    "total": 61150,
+    "repair": 41347,
+    "lookup": 17695,
+    "fixed": 2108
+  },
+  "effectiveAddedFixed": 2034,
+  "effectiveAddedRepair": 29691,
+  "newLookupForms": 47634,
+  "categories": {
+    "法律": 9894,
+    "计算机": 12854,
+    "医学": 18749,
+    "音乐": 1148,
+    "文学与流行文化": 797,
+    "财经": 3830,
+    "历史人物": 13658,
+    "哲学与思想": 659
+  },
+  "timing": "No measured milliseconds added; original public timing data remain unchanged.",
+  "boundary": "Lookup-only phrases do not become forced reading units. Fixed Han forms have a 16-character ceiling.",
+  "unavailable": "Bulk Wikidata query returned HTTP 429 during an upstream outage; only the seven saved entity snapshots are included."
+}

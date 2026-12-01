@@ -125,7 +125,7 @@ function animatePageTurn(direction) {
   }
 }
 reducedMotion.addEventListener('change',() => { if (reducedMotion.matches) cancelPageTurn(); });
-function isPageMode() { return activeMode === 'normal' || activeMode === 'color'; }
+function isPageMode() { return activeMode === 'normal'; }
 function renderPages() {
   if (!bookViewport || !sample || !isPageMode()) return;
   const spreadCount = Math.max(1,Math.ceil(pageCount / pagesPerSpread));
@@ -255,6 +255,27 @@ function togglePlayback() {
 function setPosition(next) {
   pause(); index = Math.max(0,Math.min(records.length - 1,next)); renderPosition(); pause();
 }
+const pageOptions = document.querySelector('#page-options');
+const optionsToggle = document.querySelector('#page-options-toggle');
+const sentenceColors = document.querySelector('#sentence-colors');
+function setOptionsOpen(open) {
+  pageOptions.hidden = !open;
+  optionsToggle.setAttribute('aria-expanded', String(open));
+}
+optionsToggle?.addEventListener('click', () => {
+  setOptionsOpen(pageOptions.hidden);
+  if (!pageOptions.hidden) sentenceColors.focus();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && pageOptions && !pageOptions.hidden) {
+    setOptionsOpen(false);
+    optionsToggle.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (pageOptions && !pageOptions.hidden && !pageOptions.contains(event.target) && !optionsToggle.contains(event.target)) setOptionsOpen(false);
+});
+sentenceColors?.addEventListener('change', () => panel.classList.toggle('color', sentenceColors.checked));
 function activate(tab) {
   if (!tab || !panel) return;
   cancelPageTurn();
@@ -265,6 +286,9 @@ function activate(tab) {
   pause(); activeMode = tab.dataset.mode;
   tabs.forEach(t => { t.setAttribute('aria-selected',String(t === tab)); t.tabIndex = t === tab ? 0 : -1; });
   panel.className = `page-text ${activeMode}`; panel.setAttribute('aria-labelledby',tab.id);
+  setOptionsOpen(false);
+  optionsToggle.hidden = !isPageMode();
+  panel.classList.toggle('color', isPageMode() && sentenceColors.checked);
   sample.hidden = !isPageMode();
   if (bookViewport) bookViewport.hidden = !isPageMode();
   if (pageControls) pageControls.hidden = !isPageMode();
@@ -347,3 +371,32 @@ const preferred=/Mac/i.test(os)?'mac':/Win/i.test(os)?'windows':null;
 if(preferred)document.querySelectorAll('.hero-actions .button').forEach(link=>{
  const match=link.hasAttribute(`data-${preferred}-download`);link.classList.toggle('primary',match);link.classList.toggle('secondary',!match);
 });
+
+const siteMenu = document.querySelector('#site-menu');
+if (siteMenu) {
+  const nav = document.querySelector('#site-nav');
+  const narrow = matchMedia('(max-width:540px)');
+  function closeMenu() {
+    siteMenu.hidden = !narrow.matches;
+    nav.hidden = narrow.matches;
+    siteMenu.setAttribute('aria-expanded', 'false');
+  }
+  closeMenu();
+  narrow.addEventListener('change', closeMenu);
+  siteMenu.addEventListener('click', () => {
+    nav.hidden = !nav.hidden;
+    siteMenu.setAttribute('aria-expanded', String(!nav.hidden));
+    if (!nav.hidden) nav.querySelector('a').focus();
+  });
+  document.addEventListener('click', event => {
+    if (narrow.matches && !siteMenu.contains(event.target)) closeMenu();
+  });
+  document.addEventListener('focusin', event => {
+    if (narrow.matches && !nav.hidden && !nav.contains(event.target) && !siteMenu.contains(event.target)) closeMenu();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && narrow.matches && !nav.hidden) {
+      closeMenu(); siteMenu.focus();
+    }
+  });
+}

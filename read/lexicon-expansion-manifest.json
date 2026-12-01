@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "counts": {
+    "baseline_dictionary_records": 294591,
+    "baseline_fixed_forms": 14691,
+    "fixed_forms": 23815,
+    "added_fixed_forms": 9124,
+    "segmentation_entries": 351799,
+    "new_word_forms": 228233,
+    "new_timing_seeds": 228038,
+    "total_timing_seeds": 525947,
+    "rsvp_validated": 0
+  },
+  "sources": [
+    [
+      {
+        "source": "fxsjy/jieba",
+        "commit": "67fa2e36e72f69d9134b8a1037b83fbb070b9775",
+        "url": "https://raw.githubusercontent.com/fxsjy/jieba/67fa2e36e72f69d9134b8a1037b83fbb070b9775/LICENSE",
+        "file": "LICENSE",
+        "bytes": 1075,
+        "sha256": "18ba0984839f85853b29fadaf992f7dba8fd0ca0fbeae34de2b8735222dc7a37"
+      },
+      {
+        "source": "fxsjy/jieba",
+        "commit": "67fa2e36e72f69d9134b8a1037b83fbb070b9775",
+        "url": "https://raw.githubusercontent.com/fxsjy/jieba/67fa2e36e72f69d9134b8a1037b83fbb070b9775/extra_dict/dict.txt.big",
+        "file": "dict.txt.big",
+        "bytes": 8583143,
+        "sha256": "b16011275c42955ccd81fc1adecc93a59dbb7926af69d93fc95d4943d40f6aad"
+      }
+    ],
+    [
+      {
+        "source": "thunlp/THUOCL",
+        "commit": "a30ce79d895d01ab5132a5c74c29703ff7efb4cc",
+        "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/LICENSE",
+        "file": "THUOCL-LICENSE",
+        "bytes": 1063,
+        "sha256": "db4b8cca414db4cf487b933d07a0514f77caf44f9f3d392f2bc9d7ba0d511c58"
+      },
+      {
+        "source": "thunlp/THUOCL",
+        "commit": "a30ce79d895d01ab5132a5c74c29703ff7efb4cc",
+        "url": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_chengyu.txt",
+        "file": "THUOCL_chengyu.txt",
+        "bytes": 166549,
+        "sha256": "c339d5d6e37d4f8ecdcb82f2a02b7fdfc66796f0a5215155f2aff8a77e89a7eb"
+      }
+    ]
+  ],
+  "narrative_review": [
+    "蓦然回首",
+    "斑驳陆离",
+    "人间烟火",
+    "踉踉跄跄",
+    "恍恍惚惚",
+    "战战兢兢",
+    "跌跌撞撞",
+    "影影绰绰",
+    "依依不舍",
+    "不紧不慢",
+    "不慌不忙",
+    "不声不响",
+    "半信半疑",
+    "欲言又止",
+    "若有所思",
+    "心有余悸",
+    "五味杂陈"
+  ],
+  "timing_method": "Existing GD/length seeds retained; additions use same length medians/extrapolation, never frequency or user comprehension.",
+  "outputs": {
+    "chinese-research.sqlite3": "4136293d97ddb80f49efb9132fb736ccf29d878d6f10cf822e6ea5fd4b496c48",
+    "idiom-forms.json": "53801a9f0dd1943c069a929c07fd3f2e91ee33bbceac813fdf9bed32ade239a5"
+  }
+}
